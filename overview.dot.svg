@@ -34,7 +34,7 @@
 <g id="node3" class="node">
 <title>xxhash.h</title>
 <g id="a_node3"><a xlink:href="https://raw.githubusercontent.com/mulle-c/xxHash" xlink:title="xxhash.h">
-<polygon fill="lightgrey" stroke="black" points="183.75,-36 104,-36 104,0 183.75,0 183.75,-36"/>
+<polygon fill="yellow" stroke="black" points="183.75,-36 104,-36 104,0 183.75,0 183.75,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="143.88" y="-13.32" font-family="Times,serif" font-size="14.00">xxhash.h</text>
 </a>
 </g>

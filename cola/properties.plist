@@ -25,7 +25,6 @@
    embedded =
    (
       {
-         description="xxHash - Extremely fast hash algorithm";
          domain="github";
          name="src/xxhash/xxhash.h";
          repo="xxHash";
